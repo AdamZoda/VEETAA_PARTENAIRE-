@@ -1,0 +1,5 @@
+{
+  "name": "Vetaa Partner Portal",
+  "description": "A professional management portal for Vetaa ecosystem partners, supporting multi-store management, real-time orders, and product CRUD.",
+  "requestFramePermissions": []
+}
